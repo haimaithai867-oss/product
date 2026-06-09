@@ -1,0 +1,78 @@
+{
+  "conversation": {
+    "questions": [
+      {
+        "id": "q_voice_quality",
+        "type": "enum",
+        "label": "语音质量",
+        "value": "q_voice_quality",
+        "required": true,
+        "options": [
+          { "id": "vq_valid", "label": "有效", "value": "有效" },
+          { "id": "vq_invalid", "label": "无效", "value": "无效" }
+        ]
+      },
+      {
+        "id": "q_relevant",
+        "type": "enum",
+        "label": "语音是视频是否相关",
+        "value": "q_relevant",
+        "required": true,
+        "options": [
+          { "id": "rel_yes", "label": "是", "value": "是" },
+          { "id": "rel_no", "label": "否", "value": "否" }
+        ]
+      },
+      {
+        "id": "q_scene",
+        "type": "enum",
+        "label": "使用场景",
+        "value": "q_scene",
+        "required": true,
+        "options": [
+          { "id": "scene_social", "label": "社交互动", "value": "社交互动" },
+          { "id": "scene_opinion", "label": "观点表达", "value": "观点表达" },
+          { "id": "scene_lowquality", "label": "低质/有害", "value": "低质/有害" },
+          { "id": "scene_other", "label": "其他", "value": "其他" }
+        ]
+      },
+      {
+        "id": "q_feel",
+        "type": "enum",
+        "label": "听感",
+        "value": "q_feel",
+        "required": true,
+        "options": [
+          { "id": "feel_positive", "label": "正面", "value": "正面" },
+          { "id": "feel_neutral", "label": "无感", "value": "无感" },
+          { "id": "feel_negative", "label": "负面", "value": "负面" }
+        ]
+      }
+    ]
+  },
+  "question": {
+    "questions": []
+  },
+  "message": {
+    "questions": [],
+    "is_sortable": false,
+    "is_sn_unique": false
+  },
+  "plugins": {
+    "content": {
+      "translator_enabled": false,
+      "google_translator_enabled": false,
+      "grammar_checking_enabled": false,
+      "message_send_diff": false
+    },
+    "conversation": {
+      "translator_enabled": false,
+      "google_translator_enabled": false,
+      "grammar_checking_enabled": false,
+      "message_send_diff": false
+    }
+  },
+  "layout": {
+    "grid": 1
+  }
+}

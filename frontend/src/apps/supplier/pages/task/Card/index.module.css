@@ -1,0 +1,8 @@
+.card {
+  background: linear-gradient(156.69deg, #ffd9b3 29.41%, #ffac6b 58.72%, #ff7a1a 93.86%);
+}
+
+.card:hover {
+  background: #ff6a00 !important;
+  box-shadow: 0 2px 10px rgb(18 19 22 / 10%);
+}

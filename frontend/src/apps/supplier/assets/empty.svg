@@ -1,0 +1,24 @@
+<svg width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- 托盘 / 盒子 -->
+  <!-- 盒子顶面（开口） -->
+  <path d="M48 92 L100 74 L152 92 L100 110 Z" fill="#E4E8EE"/>
+  <!-- 左前面 -->
+  <path d="M48 92 L100 110 L100 132 L48 114 Z" fill="#D3D9E2"/>
+  <!-- 右前面 -->
+  <path d="M152 92 L100 110 L100 132 L152 114 Z" fill="#C7CEDA"/>
+  <!-- 前面的两条占位短线 -->
+  <rect x="64" y="104" width="22" height="3.4" rx="1.7" transform="rotate(19 64 104)" fill="#9AA3AF"/>
+  <rect x="64" y="113" width="13" height="3.4" rx="1.7" transform="rotate(19 64 113)" fill="#9AA3AF"/>
+
+  <!-- 甩尾曲线 + 小圈 -->
+  <path d="M96 96 C 88 74, 124 66, 120 88 C 118 100, 134 90, 150 72"
+        stroke="#1F2329" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+
+  <!-- 橙色箭头（纸飞机） -->
+  <path d="M150 72 L168 60 L158 80 L152 76 Z" fill="#FF6A00"/>
+
+  <!-- 动感线 -->
+  <path d="M112 58 L120 53" stroke="#1F2329" stroke-width="3" stroke-linecap="round"/>
+  <path d="M118 64 L127 60" stroke="#1F2329" stroke-width="3" stroke-linecap="round"/>
+  <path d="M108 66 L114 63" stroke="#1F2329" stroke-width="3" stroke-linecap="round"/>
+</svg>
